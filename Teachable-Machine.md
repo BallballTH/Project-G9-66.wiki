@@ -28,7 +28,7 @@ A-D เดินซ้ายขวา
 
 ![Screenshot 2023-09-27 153315](https://github.com/BallballTH/Project-G9/assets/141816682/d49dfedd-6e9f-4063-b61e-fdb934f9b778)
 
-Reset
+Reset (เหมือนการกดปุ่มค้างต้องเอานิ้วออกก่อนถึงโจมตีต่อได้)
 
 
   
@@ -62,7 +62,7 @@ Special attack
   
 ![Screenshot 2023-09-27 154841](https://github.com/BallballTH/Project-G9/assets/141816682/bb96e115-6830-4c82-b389-e9ab48322557)
 
-Reset
+Reset (เหมือนการกดปุ่มค้างต้องเอานิ้วออกก่อนถึงโจมตีต่อได้)
 
 
 ![Screenshot 2023-09-27 155107](https://github.com/BallballTH/Project-G9/assets/141816682/1203136b-9019-493b-bb0d-e37773f3773b)
