@@ -11,3 +11,5 @@ _เดินถอยหลังจะเป็นการ block_
 **G - Light attack**
  
 **H - Special attack**
+
+## Player 2
