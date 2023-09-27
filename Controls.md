@@ -1,6 +1,7 @@
 # Player 1
 ![Screenshot 2023-09-27 145036](https://github.com/BallballTH/Project-G9/assets/141816682/db9892a9-ac43-451b-aed5-b555509a81dc)
- W - กระโดด
+ 
+W - กระโดด
  S - นั่ง
  A-D เดินซ้ายขวา
  _เดินถอยหลังจะเป็นการ block_
