@@ -22,7 +22,7 @@ _เดินถอยหลังจะเป็นการ block_
 4-6 เดินซ้าย-ขวา
 _เดินถอยหลังจะเป็นการ block_
 
->- Light attack
+> - Light attack
 
-?- Special attack
+? - Special attack
 
