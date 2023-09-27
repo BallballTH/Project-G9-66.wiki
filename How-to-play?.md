@@ -7,3 +7,6 @@
 5. เลือก Map (background) กดเดินเพื่อเลือกmap และยืนยัน เหมือนเดิม!
 6. รอหน้า loading ซักแป๊ป และ Fight! กันได้เลย!!
 
+![384410570_1129274274700632_9107873414420968031_n (1)](https://github.com/BallballTH/Project-G9/assets/49591895/b22ad9ea-2aef-45f0-9656-f1475a695ecc)
+
+
