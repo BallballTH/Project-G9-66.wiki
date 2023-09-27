@@ -3,10 +3,22 @@
 
 นับจากขวา
 
-1.เนปจูน -> Arts & Music
+original scratch
 
-2.บอล (660610770)-> Manager & Programmer
+1.เนปจูน (660610758) -> Arts & Music
+
+2.บอล (660610770)-> Project Manager & Programmer
 
 3.ตะวัน (660610793)-> Sound effect & Tester
 
 4.บีม (660610798) -> Animator
+
+teachable machine
+
+1.เนปจูน (660610758) -> Project Manager
+
+2.บอล (660610770)-> Designer & Trainer
+
+3.ตะวัน (660610793)-> Programmer & Trainer
+
+4.บีม (660610798) -> Tester
