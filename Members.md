@@ -3,7 +3,7 @@
 
 นับจากขวา
 
-original scratch
+**original scratch**
 
 1.เนปจูน (660610758) -> Arts & Music
 
@@ -13,7 +13,7 @@ original scratch
 
 4.บีม (660610798) -> Animator
 
-teachable machine
+**teachable machine**
 
 1.เนปจูน (660610758) -> Project Manager
 
