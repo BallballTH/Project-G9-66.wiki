@@ -79,4 +79,9 @@ Light attack
 
 Special attack
 
+# Example Gameplay
+
+[screen-capture (3) (1).webm](https://github.com/BallballTH/Project-G9/assets/49591895/8f3a5c13-4759-471b-8724-df8180287e8e)
+
+
 
