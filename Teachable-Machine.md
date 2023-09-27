@@ -1,4 +1,5 @@
 # **How to play ?**
+ yes how to play reallife addition (teachable machine)
   ## Rquired equipment
 - Camera
 - Specially created gloves
