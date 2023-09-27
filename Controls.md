@@ -12,7 +12,7 @@ _เดินถอยหลังจะเป็นการ block_
  
 **H - Special attack**
 
-## Player 2
+# Player 2
 ![Screenshot 2023-09-27 145958](https://github.com/BallballTH/Project-G9/assets/141816682/509641e6-112a-4e96-b7f0-823465bdce0c)
 
 8 - กระโดด
