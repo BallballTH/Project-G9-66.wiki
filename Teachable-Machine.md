@@ -1,13 +1,15 @@
 # **How to play ?**
-## Rquired equipment
+  ## Rquired equipment
 - Camera
 - Specially created gloves
-![379606419_275035275487178_5756412948361149389_n](https://github.com/BallballTH/Project-G9/assets/49591895/49b422fd-9556-4280-889c-0fb5d0fc5a08)
-![379636888_299673339343985_3056585729664324125_n](https://github.com/BallballTH/Project-G9/assets/49591895/d82b3819-fbb4-4092-bc99-ba985a7e5cb1)
+Player1
+![379606419_275035275487178_5756412948361149389_n](https://github.com/BallballTH/Project-G9/assets/49591895/73b41224-7862-4840-8d29-6dec59970ed7)
 
+Player2
+![379636888_299673339343985_3056585729664324125_n](https://github.com/BallballTH/Project-G9/assets/49591895/0d886fbd-0e29-4549-9f18-653518470564)
 
 เล่นเหมือนเวอร์ชั่น Original เลย แต่แค่เปลี่ยนจากการกดปุ่มตีเป็นท่าทางต่างๆและสีดังนี้!
-## Player 1
+  ## Player 1
 **Movement**
 
 ![Screenshot 2023-09-27 152908](https://github.com/BallballTH/Project-G9/assets/141816682/5896e543-bf77-4bb8-a5b0-94360998a0bc)
