@@ -16,13 +16,12 @@ A-D เดินซ้ายขวา
 
  **Actions**
 
-  
-![Screenshot 2023-09-27 153315](https://github.com/BallballTH/Project-G9/assets/141816682/6cfc924a-951b-40b3-92a8-db547400fcbd)
+![Screenshot 2023-09-27 153315](https://github.com/BallballTH/Project-G9/assets/141816682/d49dfedd-6e9f-4063-b61e-fdb934f9b778)
 
 Reset
 
 
- 
+  
 ![Screenshot 2023-09-27 153535](https://github.com/BallballTH/Project-G9/assets/141816682/97b0a379-0547-4a72-a24d-b74a5898d51e)
 
 Light attack
@@ -32,3 +31,38 @@ Light attack
 ![Screenshot 2023-09-27 153609](https://github.com/BallballTH/Project-G9/assets/141816682/ec80dcb0-9633-44f4-93c6-52b4498df051)
 
 Special attack
+
+
+## Player 2
+**Movement**
+
+![Screenshot 2023-09-27 154632](https://github.com/BallballTH/Project-G9/assets/141816682/ff32aac4-5a54-4afc-b54a-316e25087bed)
+
+8 - กระโดด
+
+5 - นั่ง
+
+4-6 เดินซ้ายขวา                                                                                                                                          
+ _ถ้าเดินถอยหลังจะเป็นการ block_
+
+
+
+ **Actions**
+
+  
+![Screenshot 2023-09-27 154841](https://github.com/BallballTH/Project-G9/assets/141816682/bb96e115-6830-4c82-b389-e9ab48322557)
+
+Reset
+
+
+![Screenshot 2023-09-27 155107](https://github.com/BallballTH/Project-G9/assets/141816682/1203136b-9019-493b-bb0d-e37773f3773b)
+
+Light attack
+
+
+  
+![Screenshot 2023-09-27 155136](https://github.com/BallballTH/Project-G9/assets/141816682/75ffb4fa-8bed-4b36-8900-f83b74b5d818)
+
+Special attack
+
+
