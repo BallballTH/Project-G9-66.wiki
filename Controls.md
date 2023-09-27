@@ -5,4 +5,4 @@
  A-D เดินซ้ายขวา
  _เดินถอยหลังจะเป็นการ block_
  **G - Light attack**
-` **H - Special attack**`
+ **H - Special attack**
