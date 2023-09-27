@@ -2,10 +2,14 @@
   ## Rquired equipment
 - Camera
 - Specially created gloves
+
 Player1
+
 ![379606419_275035275487178_5756412948361149389_n](https://github.com/BallballTH/Project-G9/assets/49591895/73b41224-7862-4840-8d29-6dec59970ed7)
 
+
 Player2
+
 ![379636888_299673339343985_3056585729664324125_n](https://github.com/BallballTH/Project-G9/assets/49591895/0d886fbd-0e29-4549-9f18-653518470564)
 
 เล่นเหมือนเวอร์ชั่น Original เลย แต่แค่เปลี่ยนจากการกดปุ่มตีเป็นท่าทางต่างๆและสีดังนี้!
