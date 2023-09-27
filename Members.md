@@ -2,7 +2,11 @@
 
 
 นับจากขวา
+
 1.เนปจูน -> Arts & Music
+
 2.บอล (660610770)-> Manager & Programmer
+
 3.ตะวัน (660610793)-> Sound effect & Tester
+
 4.บีม (660610798) -> Animator
